@@ -152,8 +152,8 @@ const QUESTIONS = [
     o: ["One-off production", "Continuous production", "Prototype production", "Batch production"],
     a: 3, why: "A set quantity, then the line is reset." },
   { q: "Mass production gives a low cost per unit because:",
-    o: ["Workers are paid more", "Set-up and tooling costs are shared over very many parts", "No machines are used", "Materials are free"],
-    a: 1, why: "Dedicated tooling is expensive but spread over huge volumes." },
+    o: ["Set-up and tooling costs are shared over very many parts", "No machines are used", "Materials are free", "Workers are paid more"],
+    a: 0, why: "Dedicated tooling is expensive but spread over huge volumes." },
   { q: "Which process makes hollow plastic bottles?",
     o: ["Sand casting", "Blow moulding", "Forging", "Machining"],
     a: 1, why: "Air inflates a hot plastic preform inside a mould." },
@@ -164,8 +164,8 @@ const QUESTIONS = [
     o: ["Removes metal with a cutter", "Fuses powder with a laser", "Heats a plastic sheet and sucks it over a mould", "Pours molten metal into sand"],
     a: 2, why: "Used for trays, packaging and car liners." },
   { q: "A forged crankshaft is tougher than a cast one because:",
-    o: ["It is lighter", "The grain flow follows the shape", "It contains more carbon", "It is painted"],
-    a: 1, why: "Forging also closes up internal voids." },
+    o: ["The grain flow follows the shape", "It contains more carbon", "It is painted", "It is lighter"],
+    a: 0, why: "Forging also closes up internal voids." },
   { q: "Cold rolling or bending a metal makes it:",
     o: ["Softer and more ductile", "Stronger and harder, but less ductile", "Magnetic", "Transparent"],
     a: 1, why: "This is work hardening. Annealing can restore ductility." },
@@ -176,8 +176,8 @@ const QUESTIONS = [
     o: ["Grain direction of the bolt", "Heat-affected zone", "Paint", "Thread"],
     a: 1, why: "Heating changes the structure of the metal near the weld." },
   { q: "Injection moulding is chosen for mass-produced plastic parts because:",
-    o: ["Moulds are cheap", "Each cycle is fast and parts are accurate and repeatable", "It needs no heat", "It suits only one-off parts"],
-    a: 1, why: "The mould is costly, so it pays off at high volume." }
+    o: ["Each cycle is fast and parts are accurate and repeatable", "It needs no heat", "It suits only one-off parts", "Moulds are cheap"],
+    a: 0, why: "The mould is costly, so it pays off at high volume." }
 ];
 
 const $ = id => document.getElementById(id);
