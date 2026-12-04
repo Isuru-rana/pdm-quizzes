@@ -143,8 +143,8 @@ const QUIZ_ID = "power-control";
 
 const QUESTIONS = [
   { q: "A power source is:",
-    o: ["A device or system that provides energy to do work", "Only a battery", "A type of linkage", "A sensor"],
-    a: 0, why: "Fuels, mains, batteries, wind and solar are all power sources." },
+    o: ["A sensor", "A device or system that provides energy to do work", "Only a battery", "A type of linkage"],
+    a: 1, why: "Fuels, mains, batteries, wind and solar are all power sources." },
   { q: "Which power source is renewable?",
     o: ["Coal", "Natural gas", "Solar", "Diesel"],
     a: 2, why: "Sunlight is replaced naturally." },
@@ -158,26 +158,26 @@ const QUESTIONS = [
     o: ["Closed loop", "Open loop", "A servo system", "A feedback system"],
     a: 1, why: "There is no feedback about the result." },
   { q: "An air conditioner holds a room at 24 °C using a:",
-    o: ["Temperature sensor and controller (closed loop)", "Timer only", "Fixed gear ratio", "Hydrogen fuel cell"],
-    a: 0, why: "The thermostat measures the room and switches the compressor." },
+    o: ["Fixed gear ratio", "Hydrogen fuel cell", "Temperature sensor and controller (closed loop)", "Timer only"],
+    a: 2, why: "The thermostat measures the room and switches the compressor." },
   { q: "An actuator:",
     o: ["Measures a quantity", "Turns a control signal into movement", "Stores energy", "Is always a lever"],
     a: 1, why: "Motors, solenoids and hydraulic cylinders are actuators." },
   { q: "A servo motor is different from a plain DC motor because it:",
-    o: ["Has built-in position feedback", "Has no shaft", "Runs only on AC", "Needs no power"],
-    a: 0, why: "The controller drives it to an exact angle." },
+    o: ["Has no shaft", "Runs only on AC", "Needs no power", "Has built-in position feedback"],
+    a: 3, why: "The controller drives it to an exact angle." },
   { q: "A stepper motor moves:",
-    o: ["In fixed steps for each pulse, often without feedback", "Only in a straight line", "Only at one speed", "Using fuel"],
-    a: 0, why: "Count the pulses to know the position: open-loop control." },
+    o: ["Using fuel", "In fixed steps for each pulse, often without feedback", "Only in a straight line", "Only at one speed"],
+    a: 1, why: "Count the pulses to know the position: open-loop control." },
   { q: "Which sensor tells a barrier controller that a car is under the arm?",
-    o: ["Inductive loop or infrared beam", "Thermocouple", "Strain gauge on the motor", "Light-dependent resistor inside the box"],
-    a: 0, why: "Both detect a vehicle in the lane." },
+    o: ["Strain gauge on the motor", "Light-dependent resistor inside the box", "Inductive loop or infrared beam", "Thermocouple"],
+    a: 2, why: "Both detect a vehicle in the lane." },
   { q: "A hydraulic cylinder is a:",
     o: ["Linear actuator", "Rotary sensor", "Power source", "Battery"],
     a: 0, why: "Pressurised oil pushes a piston in a straight line." },
   { q: "An electric car controls the motor's power mainly with:",
-    o: ["An electronic motor controller (inverter)", "A carburettor", "A gear lever only", "A fuel injector"],
-    a: 0, why: "The accelerator pedal sends a signal; the controller sets current to the motor." }
+    o: ["A carburettor", "A gear lever only", "A fuel injector", "An electronic motor controller (inverter)"],
+    a: 3, why: "The accelerator pedal sends a signal; the controller sets current to the motor." }
 ];
 
 const $ = id => document.getElementById(id);
