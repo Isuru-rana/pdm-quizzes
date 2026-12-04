@@ -158,8 +158,8 @@ const QUESTIONS = [
     o: ["Glass sheet", "Pipes and pressure vessels", "Sinks", "Gear teeth"],
     a: 1, why: "Resin-wetted fibres are wound round a rotating mandrel." },
   { q: "Heating a cold-worked metal above its recrystallisation temperature:",
-    o: ["Makes it harder", "Forms new, strain-free grains and restores ductility", "Melts it", "Adds carbon"],
-    a: 1, why: "This is what annealing does." },
+    o: ["Forms new, strain-free grains and restores ductility", "Melts it", "Adds carbon", "Makes it harder"],
+    a: 0, why: "This is what annealing does." },
   { q: "Hot working (for example hot rolling) avoids work hardening because:",
     o: ["It is done slowly", "No force is used", "It is done above the recrystallisation temperature", "The metal is wet"],
     a: 2, why: "Grains recrystallise as they are deformed." },
@@ -167,8 +167,8 @@ const QUESTIONS = [
     o: ["Transparent", "Magnetic for the first time", "Soft and ductile", "Hard but brittle"],
     a: 3, why: "Tempering afterwards reduces the brittleness." },
   { q: "Tempering is done after quenching to:",
-    o: ["Make steel even more brittle", "Reduce brittleness and increase toughness", "Remove all hardness", "Add chromium"],
-    a: 1, why: "Reheat to a lower temperature, then cool." },
+    o: ["Reduce brittleness and increase toughness", "Remove all hardness", "Add chromium", "Make steel even more brittle"],
+    a: 0, why: "Reheat to a lower temperature, then cool." },
   { q: "Toughened glass is made by:",
     o: ["Adding lead", "Slow cooling", "Machining", "Cooling the hot glass surface quickly so it is in compression"],
     a: 3, why: "It is stronger and breaks into small, blunt pieces." },
@@ -176,8 +176,8 @@ const QUESTIONS = [
     o: ["Price of the product", "Cooling rate", "Colour of the operator's overalls", "Name of the factory"],
     a: 1, why: "Temperature, cooling rate, pressure and time all change properties." },
   { q: "Welding can leave residual stresses that:",
-    o: ["Improve accuracy", "Cause distortion and can lower fatigue strength", "Make the metal transparent", "Have no effect"],
-    a: 1, why: "Stress relieving by heat treatment can reduce them." }
+    o: ["Cause distortion and can lower fatigue strength", "Make the metal transparent", "Have no effect", "Improve accuracy"],
+    a: 0, why: "Stress relieving by heat treatment can reduce them." }
 ];
 
 const $ = id => document.getElementById(id);
